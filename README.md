@@ -12,11 +12,11 @@ I'm working through the front-end track at Route Academy and shipping each proje
 
 **[QuizMaster](https://mahmoud-gad0.github.io/assignment-11-quiz-app/quiz-app/)** - pick a category, difficulty and number of questions; questions are fetched from the Open Trivia DB API and scored as you go. JavaScript. [code](https://github.com/mahmoud-gad0/assignment-11-quiz-app)
 
-**[عدسة](https://mahmoud-gad0.github.io/adasa-react/)** - an Arabic RTL blog for a photography site. React, Bootstrap, FontAwesome. [code](https://github.com/mahmoud-gad0/adasa-react)
+**[Adasa (عدسة)](https://mahmoud-gad0.github.io/adasa-react/)** - an Arabic RTL blog for a photography site. React, Bootstrap, FontAwesome. [code](https://github.com/mahmoud-gad0/adasa-react)
 
 **[Wanderlust](https://mahmoud-gad0.github.io/nutriplan-js-exam/)** - a travel dashboard that pulls public holidays, events, weather and long weekends from public APIs. JavaScript. [code](https://github.com/mahmoud-gad0/nutriplan-js-exam)
 
-**[مدبّر](https://mahmoud-gad0.github.io/mudabbir/)** - an Arabic RTL personal-finance dashboard in plain HTML and CSS. [code](https://github.com/mahmoud-gad0/mudabbir)
+**[Mudabbir (مدبّر)](https://mahmoud-gad0.github.io/mudabbir/)** - an Arabic RTL personal-finance dashboard in plain HTML and CSS. [code](https://github.com/mahmoud-gad0/mudabbir)
 
 **[The UX Review](https://mahmoud-gad0.github.io/-ux-review-blog/)** - a brutalist editorial blog layout written in SCSS. [code](https://github.com/mahmoud-gad0/-ux-review-blog)
 
